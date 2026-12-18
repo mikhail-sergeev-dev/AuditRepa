@@ -1,2 +1,7 @@
-AuditModule/.idea
-api_getway/.idea
+__pycache__/
+*.py[cod]
+.idea/
+.venv/
+venv/
+.pytest_cache/
+.env
